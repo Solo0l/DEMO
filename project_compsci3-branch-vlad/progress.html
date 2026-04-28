@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computational Thinking Portal | Progress</title>
+    <!-- page styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/progress.css" />
+    <!-- page scripts -->
+    <script src="js/navigation.js" defer></script>
+    <script src="js/graph-data.js" defer></script>
+    <script src="js/progress.js" defer></script>
+  </head>
+  <body data-page="progress">
+    <!-- navigation bar -->
+    <header class="site-header">
+      <nav class="top-nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html">CT Portal</a>
+        <ul class="nav-links">
+          <li><a data-nav="home" href="index.html">Home</a></li>
+          <li><a data-nav="experience" href="experience.html">Experience</a></li>
+          <li><a data-nav="learn" href="learn.html">Learn</a></li>
+          <li><a data-nav="progress" href="progress.html">Progress</a></li>
+          <li><a data-nav="leaderboard" href="leaderboard.html">Leaderboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container progress-shell">
+      <!-- page header -->
+      <section class="page-intro fade-up">
+        <h1>Your Progress</h1>
+        <p>Track your journey through the computational thinking concepts</p>
+      </section>
+
+      <!-- stats row -->
+      <section class="stats-row fade-up delay-1">
+        <!-- overall completion -->
+        <div class="stat-card">
+          <span class="stat-icon">&#9733;</span>
+          <div class="stat-body">
+            <span class="stat-value" id="overall-percent">0%</span>
+            <span class="stat-label">Completed</span>
+          </div>
+          <div class="stat-bar">
+            <div class="stat-bar-fill" id="overall-fill"></div>
+          </div>
+        </div>
+
+        <!-- streak -->
+        <div class="stat-card streak-card">
+          <span class="stat-icon streak-icon">&#9889;</span>
+          <div class="stat-body">
+            <span class="stat-value">3</span>
+            <span class="stat-label">Day Streak</span>
+          </div>
+          <div class="streak-dots">
+            <span class="streak-dot is-active" title="Day 1"></span>
+            <span class="streak-dot is-active" title="Day 2"></span>
+            <span class="streak-dot is-active" title="Day 3"></span>
+            <span class="streak-dot" title="Day 4"></span>
+            <span class="streak-dot" title="Day 5"></span>
+            <span class="streak-dot" title="Day 6"></span>
+            <span class="streak-dot" title="Day 7"></span>
+          </div>
+        </div>
+
+        <!-- topics explored -->
+        <div class="stat-card">
+          <span class="stat-icon">&#9776;</span>
+          <div class="stat-body">
+            <span class="stat-value" id="topics-done">0 / 5</span>
+            <span class="stat-label">Topics Explored</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- topic checklist -->
+      <section class="section-block fade-up delay-2">
+        <h2>Topics</h2>
+        <div class="topic-grid" id="topic-list"></div>
+      </section>
+
+      <!-- badges -->
+      <section class="section-block fade-up delay-3">
+        <h2>Badges</h2>
+        <div class="badge-grid" id="badges"></div>
+      </section>
+    </main>
+
+    <!-- site footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>Address</h3>
+          <p>Oxford Rd, Manchester<br>M13 9PL, United Kingdom</p>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>More Links</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.manchester.ac.uk/study/undergraduate/courses/2026/12952/bsc-computer-science-with-an-integrated-foundation-year/" target="_blank" rel="noopener">Course Description</a></li>
+            <li><a href="https://my.manchester.ac.uk/" target="_blank" rel="noopener">Student Portal</a></li>
+            <li><a href="https://www.se.manchester.ac.uk/connect/contact/" target="_blank" rel="noopener">Contact Admissions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Computational Thinking Portal. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

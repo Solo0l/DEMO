@@ -1,0 +1,351 @@
+/* page wrapper */
+.lb-shell {
+  padding: 36px 0 60px;
+  display: grid;
+  gap: 28px;
+}
+
+/* podium section */
+.lb-podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px 20px 0;
+}
+
+.lb-podium-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  max-width: 180px;
+}
+
+/* podium avatar */
+.lb-podium-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--lb-colour, var(--accent-1));
+  background: color-mix(in srgb, var(--lb-colour, var(--accent-0)) 15%, rgba(8, 14, 26, 0.8));
+  border: 3px solid var(--lb-colour, var(--accent-0));
+  box-shadow: 0 0 20px color-mix(in srgb, var(--lb-colour, var(--accent-0)) 30%, transparent);
+}
+
+.lb-podium-gold .lb-podium-avatar {
+  width: 76px;
+  height: 76px;
+  font-size: 1.6rem;
+  border-width: 3px;
+  box-shadow: 0 0 28px color-mix(in srgb, var(--lb-colour, var(--accent-0)) 40%, transparent);
+}
+
+.lb-podium-medal {
+  font-size: 1.6rem;
+  margin-top: -6px;
+}
+
+.lb-podium-gold .lb-podium-medal {
+  font-size: 2rem;
+}
+
+.lb-podium-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-0);
+}
+
+.lb-podium-gold .lb-podium-name {
+  font-size: 1.15rem;
+}
+
+.lb-podium-score {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent-1);
+}
+
+.lb-podium-title {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(116, 149, 201, 0.18);
+  background: rgba(13, 23, 39, 0.5);
+}
+
+/* pedestal */
+.lb-pedestal {
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+  display: grid;
+  place-items: start center;
+  padding-top: 16px;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Orbitron", monospace;
+  color: rgba(255, 255, 255, 0.12);
+}
+
+.lb-podium-gold .lb-pedestal {
+  background: linear-gradient(180deg, rgba(255, 200, 60, 0.18), rgba(255, 200, 60, 0.04));
+  border: 1px solid rgba(255, 200, 60, 0.25);
+  border-bottom: none;
+  box-shadow: 0 -8px 30px rgba(255, 200, 60, 0.08);
+}
+
+.lb-podium-silver .lb-pedestal {
+  background: linear-gradient(180deg, rgba(192, 210, 235, 0.12), rgba(192, 210, 235, 0.03));
+  border: 1px solid rgba(192, 210, 235, 0.18);
+  border-bottom: none;
+}
+
+.lb-podium-bronze .lb-pedestal {
+  background: linear-gradient(180deg, rgba(205, 127, 50, 0.14), rgba(205, 127, 50, 0.03));
+  border: 1px solid rgba(205, 127, 50, 0.2);
+  border-bottom: none;
+}
+
+/* table section */
+.lb-table-wrap {
+  padding: 22px;
+  border-radius: var(--radius-1);
+  border: 1px solid var(--border-0);
+  background: linear-gradient(165deg, rgba(14, 24, 43, 0.96), rgba(8, 16, 30, 0.9));
+  box-shadow: var(--shadow-0);
+}
+
+.lb-table-wrap h2 {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.lb-table {
+  display: grid;
+  gap: 6px;
+}
+
+.lb-row {
+  display: grid;
+  grid-template-columns: 50px 1.5fr 1fr 1fr 1fr 0.8fr;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(116, 149, 201, 0.1);
+  background: rgba(8, 15, 26, 0.5);
+  transition: border-color 260ms ease-in-out;
+}
+
+.lb-row:hover {
+  border-color: rgba(47, 214, 255, 0.25);
+}
+
+.lb-row-header {
+  background: transparent;
+  border-color: transparent;
+  padding: 6px 14px;
+}
+
+.lb-row-header .lb-cell {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.lb-row-gold {
+  border-color: rgba(255, 200, 60, 0.25);
+  background: linear-gradient(90deg, rgba(255, 200, 60, 0.06), transparent);
+}
+
+.lb-cell {
+  font-size: 0.82rem;
+  color: var(--text-1);
+}
+
+.lb-rank {
+  font-weight: 700;
+  font-family: "Orbitron", monospace;
+  color: var(--text-0);
+  font-size: 0.88rem;
+}
+
+.lb-player {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text-0);
+}
+
+.lb-mini-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--lb-colour, var(--accent-1));
+  background: color-mix(in srgb, var(--lb-colour, var(--accent-0)) 15%, rgba(8, 14, 26, 0.8));
+  border: 2px solid var(--lb-colour, var(--accent-0));
+  flex-shrink: 0;
+}
+
+.lb-score-cell {
+  font-weight: 700;
+  color: var(--accent-1);
+  font-family: "Orbitron", monospace;
+}
+
+/* stats breakdown */
+.lb-breakdown {
+  padding: 22px;
+  border-radius: var(--radius-1);
+  border: 1px solid var(--border-0);
+  background: linear-gradient(165deg, rgba(14, 24, 43, 0.96), rgba(8, 16, 30, 0.9));
+  box-shadow: var(--shadow-0);
+}
+
+.lb-breakdown h2 {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.lb-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.lb-stat-card {
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--lb-colour, var(--accent-0)) 25%, transparent);
+  background: color-mix(in srgb, var(--lb-colour, var(--accent-0)) 4%, rgba(8, 15, 26, 0.7));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lb-stat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lb-stat-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--lb-colour, var(--accent-1));
+  background: color-mix(in srgb, var(--lb-colour, var(--accent-0)) 15%, rgba(8, 14, 26, 0.8));
+  border: 2px solid var(--lb-colour, var(--accent-0));
+}
+
+.lb-stat-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-0);
+}
+
+/* stat bar rows */
+.lb-bar-row {
+  display: grid;
+  grid-template-columns: 52px 1fr 30px;
+  align-items: center;
+  gap: 8px;
+}
+
+.lb-bar-label {
+  font-size: 0.68rem;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lb-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(13, 23, 39, 0.85);
+  border: 1px solid rgba(116, 149, 201, 0.12);
+  overflow: hidden;
+}
+
+.lb-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--lb-colour, var(--accent-0)), color-mix(in srgb, var(--lb-colour, var(--accent-0)) 70%, #fff));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--lb-colour, var(--accent-0)) 40%, transparent);
+  transition: width 600ms ease-in-out;
+}
+
+.lb-bar-value {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-0);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* tablet */
+@media (max-width: 900px) {
+  .lb-row {
+    grid-template-columns: 40px 1.2fr 1fr 1fr 1fr 0.8fr;
+    font-size: 0.75rem;
+  }
+
+  .lb-podium {
+    gap: 8px;
+  }
+}
+
+/* mobile */
+@media (max-width: 640px) {
+  .lb-podium {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lb-podium-col {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .lb-pedestal {
+    height: 60px !important;
+    border-radius: 12px;
+    border-bottom: 1px solid;
+  }
+
+  .lb-row {
+    grid-template-columns: 36px 1fr 1fr;
+    gap: 4px;
+  }
+
+  .lb-row-header .lb-cell:nth-child(n+4) {
+    display: none;
+  }
+
+  .lb-row .lb-cell:nth-child(n+4) {
+    display: none;
+  }
+
+  .lb-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

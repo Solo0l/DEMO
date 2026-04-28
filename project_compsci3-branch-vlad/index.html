@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computational Thinking Portal | Home</title>
+    <!-- page styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <!-- page scripts -->
+    <script src="js/navigation.js" defer></script>
+  </head>
+  <body data-page="home">
+    
+    <!-- navigation bar -->
+    <header class="site-header">
+      <nav class="top-nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html">CT Portal</a>
+        <ul class="nav-links">
+          <li><a data-nav="home" href="index.html">Home</a></li>
+          <li><a data-nav="experience" href="experience.html">Experience</a></li>
+          <li><a data-nav="learn" href="learn.html">Learn</a></li>
+          <li><a data-nav="progress" href="progress.html">Progress</a></li>
+          <li><a data-nav="leaderboard" href="leaderboard.html">Leaderboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- homepage hero -->
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-up">
+          <p class="eyebrow"></p>
+          <h1>Computational Thinking Portal</h1>
+          <p class="hero-subtitle">For Foundation Year Students</p>
+          <p class="tagline">Decompose. Analyse. Solve.</p>
+          <a class="btn btn-primary" href="learn.html">Explore Learn Space</a>
+        </div>
+      </section>
+
+      <!-- concept preview -->
+      <section class="section container fade-up delay-1">
+        <div class="section-header" style="text-align:center;margin-bottom:24px">
+          <h2>Interactive Knowledge Graph</h2>
+          <p>Every concept connects. Click a node to explore topics, track your progress, and build understanding</p>
+        </div>
+        <a class="concept-preview-link" href="learn.html">
+          <div class="concept-preview" aria-hidden="true">
+            <!-- animated edges -->
+            <svg class="preview-lines" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet">
+              <!-- root → children -->
+              <line class="preview-edge" x1="400" y1="175" x2="160" y2="108" />
+              <line class="preview-edge" x1="400" y1="175" x2="640" y2="108" />
+              <line class="preview-edge" x1="400" y1="175" x2="400" y2="320" />
+            </svg>
+            <!-- nodes -->
+            <span class="pv-node pv-root" style="top:48%;left:50%">Computational Thinking</span>
+            <span class="pv-node pv-child" style="top:27%;left:20%">Problems &amp; Solutions</span>
+            <span class="pv-node pv-child" style="top:27%;left:80%">Describing Algorithms</span>
+            <span class="pv-node pv-child" style="top:80%;left:50%">Developing Algorithms</span>
+            <span class="pv-node pv-leaf" style="top:9%;left:8%">Comp. Baking</span>
+            <span class="pv-node pv-leaf" style="top:9%;left:32%">Pseudocode</span>
+            <span class="pv-node pv-leaf" style="top:9%;left:66%">Control Flow</span>
+            <span class="pv-node pv-leaf" style="top:9%;left:92%">Mazes</span>
+            <span class="pv-node pv-leaf" style="top:90%;left:27%">Loops</span>
+            <span class="pv-node pv-leaf" style="top:90%;left:73%">Refinement</span>
+            <!-- ghost nodes (hint at more) -->
+            <span class="pv-node pv-ghost" style="top:2%;left:2%"></span>
+            <span class="pv-node pv-ghost" style="top:2%;left:98%"></span>
+            <span class="pv-node pv-ghost" style="top:97%;left:13%"></span>
+            <span class="pv-node pv-ghost" style="top:97%;left:87%"></span>
+            <!-- CTA overlay -->
+            <div class="pv-cta">
+              <span class="pv-cta-text">Explore Full Graph</span>
+              <span class="pv-cta-arrow">&#8594;</span>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <!-- university info section -->
+      <section class="section uni-info fade-up delay-2">
+        <div class="uni-info-grid">
+
+          <!-- left: about card -->
+          <div class="uni-info-card">
+            <div class="uni-info-content">
+              <h2>The University of Manchester</h2>
+              <p>A founding member of the Russell Group, UoM offers a 4-year BSc Computer Science with Integrated Foundation Year, preparing you for a full degree with hands-on learning and world-class research facilities</p>
+              <div class="uni-info-actions">
+                <a class="btn btn-primary" href="https://www.ucas.com/" target="_blank" rel="noopener">Apply through UCAS</a>
+                <a class="btn btn-outline" href="https://www.manchester.ac.uk/" target="_blank" rel="noopener">Visit UoM Website</a>
+              </div>
+            </div>
+            <div class="uni-info-badge">
+              <div class="uni-logo-wrap">
+                <img class="uni-logo-img" src="logo.png" alt="University of Manchester 1824" />
+              </div>
+            </div>
+          </div>
+
+          <!-- right: stats card -->
+          <div class="uni-info-card uni-stats-card">
+            <h2>Key Statistics</h2>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-value">#35</span>
+                <span class="stat-label">QS World Ranking</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">#5</span>
+                <span class="stat-label">Research Power in UK (REF 2021)</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">26</span>
+                <span class="stat-label">Nobel Laureates</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">46,000+</span>
+                <span class="stat-label">Students</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">94%</span>
+                <span class="stat-label">Graduate Employment</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">#1</span>
+                <span class="stat-label">Most Targeted by UK Employers (2026)</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- reset progress -->
+      <section class="section container fade-up" style="text-align:center;padding-bottom:0">
+        <button class="btn btn-outline" id="reset-progress">Reset All Progress</button>
+      </section>
+
+      <script>
+        document.getElementById("reset-progress").addEventListener("click", function () {
+          if (!confirm("This will reset all your progress and badges. Are you sure?")) return;
+          localStorage.removeItem("ctp-progress");
+          localStorage.removeItem("ctp-contacted");
+          alert("Progress has been reset!");
+          location.reload();
+        });
+      </script>
+    </main>
+
+    <!-- site footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>Address</h3>
+          <p>Oxford Rd, Manchester<br>M13 9PL, United Kingdom</p>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>More Links</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.manchester.ac.uk/study/undergraduate/courses/2026/12952/bsc-computer-science-with-an-integrated-foundation-year/" target="_blank" rel="noopener">Course Description</a></li>
+            <li><a href="https://my.manchester.ac.uk/" target="_blank" rel="noopener">Student Portal</a></li>
+            <li><a href="https://www.se.manchester.ac.uk/connect/contact/" target="_blank" rel="noopener">Contact Admissions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Computational Thinking Portal. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

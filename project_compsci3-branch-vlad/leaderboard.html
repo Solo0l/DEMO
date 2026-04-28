@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computational Thinking Portal | Leaderboard</title>
+    <!-- page styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/leaderboard.css" />
+    <!-- page scripts -->
+    <script src="js/navigation.js" defer></script>
+  </head>
+  <body data-page="leaderboard">
+    <!-- navigation bar -->
+    <header class="site-header">
+      <nav class="top-nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html">CT Portal</a>
+        <ul class="nav-links">
+          <li><a data-nav="home" href="index.html">Home</a></li>
+          <li><a data-nav="experience" href="experience.html">Experience</a></li>
+          <li><a data-nav="learn" href="learn.html">Learn</a></li>
+          <li><a data-nav="progress" href="progress.html">Progress</a></li>
+          <li><a data-nav="leaderboard" href="leaderboard.html">Leaderboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container lb-shell">
+      <!-- page header -->
+      <section class="page-intro fade-up">
+        <h1>Leaderboard</h1>
+        <p>See how the team is progressing through the portal</p>
+      </section>
+
+      <!-- podium -->
+      <section class="lb-podium fade-up delay-1" id="podium"></section>
+
+      <!-- full rankings table -->
+      <section class="lb-table-wrap fade-up delay-2">
+        <h2>Full Rankings</h2>
+        <div class="lb-table" id="lb-table"></div>
+      </section>
+
+      <!-- stats breakdown -->
+      <section class="lb-breakdown fade-up delay-3">
+        <h2>Stats Breakdown</h2>
+        <div class="lb-stats-grid" id="lb-stats"></div>
+      </section>
+    </main>
+
+    <!-- site footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3>Address</h3>
+          <p>Oxford Rd, Manchester<br>M13 9PL, United Kingdom</p>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="progress.html">Progress</a></li>
+            <li><a href="leaderboard.html">Leaderboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>More Links</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.manchester.ac.uk/study/undergraduate/courses/2026/12952/bsc-computer-science-with-an-integrated-foundation-year/" target="_blank" rel="noopener">Course Description</a></li>
+            <li><a href="https://my.manchester.ac.uk/" target="_blank" rel="noopener">Student Portal</a></li>
+            <li><a href="https://www.se.manchester.ac.uk/connect/contact/" target="_blank" rel="noopener">Contact Admissions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Computational Thinking Portal. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/leaderboard.js" defer></script>
+  </body>
+</html>

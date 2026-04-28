@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computational Thinking Portal | Learn</title>
+    <!-- page styles -->
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/learn.css" />
+    <!-- page scripts -->
+    <script src="js/navigation.js" defer></script>
+    <script src="js/graph-data.js" defer></script>
+    <script src="js/graph.js" defer></script>
+  </head>
+  <body data-page="learn">
+    <!-- navigation bar -->
+    <header class="site-header">
+      <nav class="top-nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html">CT Portal</a>
+        <ul class="nav-links">
+          <li><a data-nav="home" href="index.html">Home</a></li>
+          <li><a data-nav="experience" href="experience.html">Experience</a></li>
+          <li><a data-nav="learn" href="learn.html">Learn</a></li>
+          <li><a data-nav="progress" href="progress.html">Progress</a></li>
+          <li><a data-nav="leaderboard" href="leaderboard.html">Leaderboard</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- full-page graph viewport -->
+    <main class="graph-viewport" id="graph-viewport">
+      <div class="graph-canvas" id="graph-canvas">
+        <svg class="graph-lines" id="graph-lines" aria-hidden="true"></svg>
+        <div class="graph-nodes" id="graph-nodes"></div>
+      </div>
+
+      <!-- floating syllabus tree — top left -->
+      <aside class="float-panel syllabus-panel" aria-label="Syllabus tree">
+        <h2>Syllabus</h2>
+        <div class="tree" id="syllabus-tree"></div>
+      </aside>
+
+      <!-- floating detail panel — top right -->
+      <aside class="float-panel detail-panel" id="detail-panel" aria-live="polite" aria-label="Node details">
+        <button class="close-panel" id="close-detail" aria-label="Close details">&#10005;</button>
+        <h2 id="detail-title">Select a node</h2>
+        <p class="detail-label">Definition</p>
+        <p id="detail-definition">Choose a concept to see its definition</p>
+        <p class="detail-label">Explanation</p>
+        <p id="detail-explanation">Click any node to explore</p>
+        <p class="detail-label">Example</p>
+        <p id="detail-example">Drag the canvas to move around</p>
+        <!-- interactive demo area -->
+        <div id="detail-demo"></div>
+        <p class="detail-label">Related Nodes</p>
+        <div class="related-list" id="detail-related"></div>
+      </aside>
+
+      <!-- hint badge — bottom centre -->
+      <span class="nav-hint">Drag to pan &middot; Scroll to zoom</span>
+    </main>
+  </body>
+</html>
